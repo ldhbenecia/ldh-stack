@@ -8,7 +8,7 @@
     {
       "name": "ldh-stack",
       "source": "./",
-      "description": "관리자 방식으로 일하는 Claude Code 스킬 묶음: 지침 문서, 워커 세션, 위험도에 맞춘 검증과 머지, 마무리"
+      "description": "관리자 방식으로 일하는 Claude Code 플러그인: 지침 문서, 워커 세션, 위험도에 맞춘 검증과 머지, git 규칙 훅"
     }
   ]
 }
