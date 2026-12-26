@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "history": true,
+    "merge": true,
+    "commits": true
+  }
+}
