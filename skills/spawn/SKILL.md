@@ -22,10 +22,10 @@ argument-hint: "[역할 이름...]"
 
    ```
    git fetch origin
-   git worktree add .claude/worktrees/<차례>-<역할> -b work/<역할>-<차례> origin/main
+   git worktree add --no-track .claude/worktrees/<차례>-<역할> -b work/<역할>-<차례> origin/main
    ```
 
-   `work/...` 브랜치는 자리만 잡는 것이다. 실제 작업 브랜치는 워커가 `origin/main`에서 만든다. `.claude/worktrees/`가 `.gitignore`에 없으면 더한다.
+   `work/...` 브랜치는 자리만 잡는 것이다. 실제 작업 브랜치는 워커가 `origin/main`에서 만든다. `--no-track`을 빼면 upstream이 `origin/main`으로 잡혀 그 브랜치의 `git push`가 main으로 갈 수 있다. `.claude/worktrees/`가 `.gitignore`에 없으면 더한다.
 
 2. 세션을 띄운다.
 
