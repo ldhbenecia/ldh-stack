@@ -1,0 +1,13 @@
+{
+  "name": "ldh-stack",
+  "description": "관리자 방식으로 일하는 Claude Code 스킬 묶음: 지침 문서, 워커 세션, 위험도에 맞춘 검증과 머지, 마무리",
+  "version": "0.1.0",
+  "author": {
+    "name": "Donghyeok Lim",
+    "url": "https://github.com/ldhbenecia"
+  },
+  "homepage": "https://github.com/ldhbenecia/ldh-stack",
+  "repository": "https://github.com/ldhbenecia/ldh-stack",
+  "license": "MIT",
+  "keywords": ["skills", "workflow", "multi-session", "korean"]
+}
